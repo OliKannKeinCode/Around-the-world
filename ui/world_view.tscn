@@ -1,0 +1,79 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/world_view.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/components/progress_bar.tscn" id="2"]
+
+[node name="WorldView" type="VBoxContainer" layout_mode=3 anchors_preset=10]
+script = ExtResource("1")
+theme_type_variation = "panel"
+custom_constants/separation = 10
+
+[node name="ViewTabs" type="TabBar"]
+name = "ViewTabs"
+custom_constants/separation = 0
+tabs = ["Globus", "Nahansicht"]
+
+[node name="GlobeView" type="Control" layout_mode=3 anchors_preset=15]
+name = "GlobeView"
+
+[node name="GlobeCanvas" type="Control" layout_mode=3 anchors_preset=15]
+name = "GlobeCanvas"
+
+[node name="ProgressContainer" type="VBoxContainer" layout_mode=3 anchors_preset=12]
+offset_left = 10.0
+offset_top = -60.0
+offset_right = -10.0
+offset_bottom = -10.0
+custom_constants/separation = 4
+
+[node name="ProgressLabel" type="Label"]
+name = "ProgressLabel"
+text = "Mauerfortschritt: 0.00%"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="ProgressBar" type="PackedScene" instance=ExtResource("2")]
+name = "ProgressBar"
+
+[node name="RegionInfo" type="Label"]
+name = "RegionInfo"
+text = "Region: Europäische Ebenen | 0 / 2.000.000 m"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 13
+custom_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+
+[node name="QualityInfo" type="Label"]
+name = "QualityInfo"
+text = "Qualität: 100% | Verfall: 0 m/s"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 13
+custom_colors/font_color = Color(0.7, 0.9, 0.7, 1)
+
+[node name="CloseUpView" type="Control" layout_mode=3 anchors_preset=15]
+name = "CloseUpView"
+visible = false
+
+[node name="CloseUpCanvas" type="Control" layout_mode=3 anchors_preset=15]
+name = "CloseUpCanvas"
+
+[node name="CloseUpInfo" type="VBoxContainer" layout_mode=3 anchors_preset=12]
+offset_left = 10.0
+offset_top = -60.0
+offset_right = -10.0
+offset_bottom = -10.0
+custom_constants/separation = 4
+
+[node name="CloseUpRegionLabel" type="Label"]
+name = "CloseUpRegionLabel"
+text = "Aktueller Bauabschnitt"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="CloseUpProgressBar" type="PackedScene" instance=ExtResource("2")]
+name = "CloseUpProgressBar"
+
+[node name="ManualBuildButton" type="Button"]
+text = "Mauer bauen (10m)"
+custom_minimum_size = Vector2(150, 40)

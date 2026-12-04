@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/achievement_entry.gd" id="1"]
+
+[node name="AchievementEntry" type="HBoxContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+theme_type_variation = "panel"
+custom_constants/separation = 10
+custom_minimum_size = Vector2(0, 50)
+
+[node name="Icon" type="TextureRect"]
+custom_minimum_size = Vector2(40, 40)
+stretch_mode = 1
+
+[node name="InfoContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 2
+
+[node name="NameLabel" type="Label"]
+name = "NameLabel"
+text = "Erfolg"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="DescriptionLabel" type="Label"]
+name = "DescriptionLabel"
+text = "Beschreibung"
+theme_override_font_sizes/font_size_small = 11
+custom_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+
+[node name="ProgressLabel" type="Label"]
+name = "ProgressLabel"
+text = "0%"
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.8, 0.8, 1, 1)
+
+[node name="RewardLabel" type="Label"]
+name = "RewardLabel"
+text = "Belohnung: -"
+theme_override_font_sizes/font_size_small = 10
+custom_colors/font_color = Color(1, 0.9, 0.6, 1)
+
+[node name="PointsLabel" type="Label"]
+name = "PointsLabel"
+text = "0 Pkt"
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(1, 0.8, 0.4, 1)

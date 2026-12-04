@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/tabs/contracts_tab.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/components/event_entry.tscn" id="2"]
+
+[node name="ContractsTab" type="ScrollContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+
+[node name="ContractsContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 15
+
+[node name="ActiveEventsLabel" type="Label"]
+text = "Aktuelle Ereignisse:"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(1, 0.8, 0.6, 1)
+
+[node name="ActiveEventsList" type="VBoxContainer"]
+name = "ActiveEventsList"
+custom_constants/separation = 5
+
+[node name="ContractsLabel" type="Label"]
+text = "Verfügbare Aufträge:"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.6, 1, 0.8, 1)
+
+[node name="ContractsList" type="VBoxContainer"]
+name = "ContractsList"
+custom_constants/separation = 5

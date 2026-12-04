@@ -1,0 +1,43 @@
+[gd_resource type="GameConfig" load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[sub_resource type="GameConfig" id="GameConfig_1"]
+target_first_completion_hours = 8.0
+target_path_variance = 0.25
+target_random_buyer_multiplier = 3.0
+base_wall_cost_per_meter = {
+"stone": 10.0,
+"mortar": 5.0,
+"wood": 2.0
+}
+cost_growth_base = 1.15
+milestone_thresholds = [10, 25, 50, 100, 250, 500, 1000]
+milestone_bonus_multiplier = 2.0
+base_food_consumption = 0.1
+morale_food_threshold = 1.0
+housing_capacity_per_level = {
+"barracks": 10,
+"guild_hall": 25,
+"dormitory": 50,
+"automated_habitat": 200
+}
+max_offline_hours = 8.0
+offline_efficiency = 0.15
+base_event_chance_per_minute = 0.05
+event_cooldown_base = 300.0
+prestige_base_formula = "sqrt(wall_meters) * quality * path_multiplier"
+dynasty_diminishing_returns = 0.95
+tick_rate = 0.016666666666666666
+background_tick_rate = 0.1
+max_simulation_speed = 1000.0
+autosave_interval_seconds = 60.0
+save_version = 1
+compact_threshold = 1000.0
+scientific_threshold = 1e15
+default_precision = 2
+earth_circumference_meters = 40000000
+base_decay_rate = 0.0001
+quality_decay_factor = 2.0
+min_quality = 0.5
+max_quality = 2.0
+quality_blend_rate = 0.1
+rng_seed = 0

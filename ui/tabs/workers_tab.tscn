@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/tabs/workers_tab.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/components/worker_entry.tscn" id="2"]
+
+[node name="WorkersTab" type="ScrollContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+
+[node name="WorkersContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 10
+
+[node name="HousingInfo" type="HBoxContainer"]
+custom_constants/separation = 20
+
+[node name="HousingLabel" type="Label"]
+name = "HousingLabel"
+text = "Wohnraum: 0/0"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.8, 0.8, 0.8, 1)
+
+[node name="FoodInfo" type="Label"]
+name = "FoodInfo"
+text = "Nahrung/s: 0 | Verbrauch: 0"
+theme_override_font_sizes/font_size = 13
+custom_colors/font_color = Color(0.8, 1, 0.8, 1)
+
+[node name="MoraleInfo" type="Label"]
+name = "MoraleInfo"
+text = "Moral: 100%"
+theme_override_font_sizes/font_size = 13
+custom_colors/font_color = Color(1, 0.9, 0.6, 1)
+
+[node name="WorkersList" type="VBoxContainer"]
+name = "WorkersList"
+custom_constants/separation = 5

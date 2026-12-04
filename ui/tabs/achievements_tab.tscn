@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/tabs/achievements_tab.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/components/achievement_entry.tscn" id="2"]
+
+[node name="AchievementsTab" type="ScrollContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+
+[node name="AchievementsContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 10
+
+[node name="FilterTabs" type="TabBar"]
+name = "FilterTabs"
+tabs = ["Alle", "Fortschritt", "Strategie", "Versteckt", "Spaß"]
+
+[node name="AchievementsList" type="VBoxContainer"]
+name = "AchievementsList"
+custom_constants/separation = 5
+
+[node name="SummaryLabel" type="Label"]
+name = "SummaryLabel"
+text = "Erfolge: 0/0 | Punkte: 0"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.8, 0.8, 1, 1)

@@ -1,0 +1,59 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/tabs/dynasty_tab.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/components/meta_node_entry.tscn" id="2"]
+
+[node name="DynastyTab" type="ScrollContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+
+[node name="DynastyContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 15
+
+[node name="PrestigeInfo" type="HBoxContainer"]
+custom_constants/separation = 20
+
+[node name="PrestigeLabel" type="Label"]
+name = "PrestigeLabel"
+text = "Ruhm: 0"
+theme_override_font_sizes/font_size = 18
+custom_colors/font_color = Color(1, 0.9, 0.4, 1)
+
+[node name="DynastyLabel" type="Label"]
+name = "DynastyLabel"
+text = "Dynastie: 1"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.9, 0.7, 1, 1)
+
+[node name="PlanetLabel" type="Label"]
+name = "PlanetLabel"
+text = "Planet: Erde"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.7, 0.9, 1, 1)
+
+[node name="DynastyButton" type="Button"]
+name = "DynastyButton"
+text = "Neue Dynastie starten (50%+)"
+custom_minimum_size = Vector2(250, 40)
+flat = false
+
+[node name="MetaTreeTabs" type="TabBar"]
+name = "MetaTreeTabs"
+tabs = ["Startboni", "Effizienz", "Pfadspezialisierung", "Neue Inhalte"]
+
+[node name="MetaNodesList" type="VBoxContainer"]
+name = "MetaNodesList"
+custom_constants/separation = 5
+
+[node name="PlanetsSection" type="VBoxContainer"]
+name = "PlanetsSection"
+visible = false
+custom_constants/separation = 10
+
+[node name="PlanetsLabel" type="Label"]
+text = "Verfügbare Planeten:"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.8, 0.8, 1, 1)
+
+[node name="PlanetsList" type="VBoxContainer"]
+name = "PlanetsList"
+custom_constants/separation = 5

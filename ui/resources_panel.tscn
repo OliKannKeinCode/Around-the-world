@@ -1,0 +1,77 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/resources_panel.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/components/resource_display.tscn" id="2"]
+
+[node name="ResourcesPanel" type="VBoxContainer" layout_mode=3 anchors_preset=9]
+script = ExtResource("1")
+theme_type_variation = "panel"
+custom_constants/separation = 8
+
+[node name="Title" type="Label"]
+text = "Ressourcen"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size_title = 18
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="ResourceContainer" type="VBoxContainer"]
+custom_constants/separation = 4
+
+[node name="StoneDisplay" type="PackedScene" instance=ExtResource("2")]
+name = "StoneDisplay"
+
+[node name="WoodDisplay" type="PackedScene" instance=ExtResource("2")]
+name = "WoodDisplay"
+
+[node name="MortarDisplay" type="PackedScene" instance=ExtResource("2")]
+name = "MortarDisplay"
+
+[node name="FoodDisplay" type="PackedScene" instance=ExtResource("2")]
+name = "FoodDisplay"
+
+[node name="GoldDisplay" type="PackedScene" instance=ExtResource("2")]
+name = "GoldDisplay"
+
+[node name="KnowledgeDisplay" type="PackedScene" instance=ExtResource("2")]
+name = "KnowledgeDisplay"
+
+[node name="PrestigeDisplay" type="PackedScene" instance=ExtResource("2")]
+name = "PrestigeDisplay"
+
+[node name="Separator1" type="HSeparator"]
+
+[node name="RatesTitle" type="Label"]
+text = "Produktionsraten (/s)"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size_small = 13
+custom_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+
+[node name="RatesContainer" type="VBoxContainer"]
+custom_constants/separation = 2
+
+[node name="StoneRate" type="PackedScene" instance=ExtResource("2")]
+name = "StoneRate"
+
+[node name="WoodRate" type="PackedScene" instance=ExtResource("2")]
+name = "WoodRate"
+
+[node name="MortarRate" type="PackedScene" instance=ExtResource("2")]
+name = "MortarRate"
+
+[node name="FoodRate" type="PackedScene" instance=ExtResource("2")]
+name = "FoodRate"
+
+[node name="GoldRate" type="PackedScene" instance=ExtResource("2")]
+name = "GoldRate"
+
+[node name="KnowledgeRate" type="PackedScene" instance=ExtResource("2")]
+name = "KnowledgeRate"
+
+[node name="Separator2" type="HSeparator"]
+
+[node name="WorkerFoodInfo" type="Label"]
+name = "WorkerFoodInfo"
+text = "Arbeiter: 0 | Nahrung/s: 0 | Wohnraum: 0/0"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size_small = 12
+custom_colors/font_color = Color(0.6, 0.8, 0.6, 1)

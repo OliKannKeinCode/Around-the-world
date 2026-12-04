@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/ticker.gd" id="1"]
+
+[node name="Ticker" type="HBoxContainer" layout_mode=3 anchors_preset=4]
+script = ExtResource("1")
+custom_constants/separation = 20
+custom_minimum_size = Vector2(0, 30)
+
+[node name="Mask" type="Control" layout_mode=3 anchors_preset=15]
+name = "Mask"
+clip_contents = true
+
+[node name="TickerContainer" type="HBoxContainer" layout_mode=3 anchors_preset=15]
+name = "TickerContainer"
+custom_constants/separation = 50
+
+[node name="Label" type="Label"]
+name = "Label"
+text = "Willkommen bei Wall Around the World! Baue eine Mauer um den gesamten Planeten."
+horizontal_alignment = 0
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.8, 0.8, 0.9, 1)
+autowrap_mode = 0
+clip_text = true

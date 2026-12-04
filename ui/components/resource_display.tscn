@@ -1,0 +1,35 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/resource_display.gd" id="1"]
+
+[node name="ResourceDisplay" type="HBoxContainer"]
+script = ExtResource("1")
+custom_constants/separation = 8
+
+[node name="Icon" type="TextureRect"]
+custom_minimum_size = Vector2(24, 24)
+stretch_mode = 1
+
+[node name="InfoContainer" type="VBoxContainer"]
+custom_constants/separation = 0
+
+[node name="NameLabel" type="Label"]
+name = "NameLabel"
+text = "Resource"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="ValueLabel" type="Label"]
+name = "ValueLabel"
+text = "0"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+horizontal_alignment = 2
+
+[node name="RateLabel" type="Label"]
+name = "RateLabel"
+text = "+0/s"
+theme_override_font_sizes/font_size_small = 11
+custom_colors/font_color = Color(0.6, 1, 0.6, 1)
+horizontal_alignment = 2
+visible = false

@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/tooltip.gd" id="1"]
+
+[node name="Tooltip" type="Panel" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+visible = false
+theme_type_variation = "tooltip"
+custom_minimum_size = Vector2(200, 100)
+
+[node name="Content" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 4
+
+[node name="TitleLabel" type="Label"]
+name = "TitleLabel"
+text = "Tooltip"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(1, 1, 0.8, 1)
+
+[node name="BodyLabel" type="Label"]
+name = "BodyLabel"
+text = "Beschreibung"
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+autowrap_mode = 1
+
+[node name="CostLabel" type="Label"]
+name = "CostLabel"
+text = "Kosten: -"
+theme_override_font_sizes/font_size = 11
+custom_colors/font_color = Color(1, 0.8, 0.6, 1)
+
+[node name="EffectLabel" type="Label"]
+name = "EffectLabel"
+text = "Wirkung: -"
+theme_override_font_sizes/font_size = 11
+custom_colors/font_color = Color(0.6, 1, 0.6, 1)
+
+[node name="DownsideLabel" type="Label"]
+name = "DownsideLabel"
+text = ""
+theme_override_font_sizes/font_size = 11
+custom_colors/font_color = Color(1, 0.6, 0.6, 1)
+visible = false

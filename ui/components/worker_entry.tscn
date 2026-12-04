@@ -1,0 +1,45 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/worker_entry.gd" id="1"]
+
+[node name="WorkerEntry" type="HBoxContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+theme_type_variation = "panel"
+custom_constants/separation = 10
+custom_minimum_size = Vector2(0, 50)
+
+[node name="InfoContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 2
+
+[node name="NameLabel" type="Label"]
+name = "NameLabel"
+text = "Arbeiter"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="DetailsLabel" type="Label"]
+name = "DetailsLabel"
+text = "Effizienz: 1.0 | Nahrung: 0.1/s"
+theme_override_font_sizes/font_size_small = 11
+custom_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+
+[node name="CountContainer" type="HBoxContainer"]
+custom_constants/separation = 5
+
+[node name="CountLabel" type="Label"]
+name = "CountLabel"
+text = "Anzahl: 0"
+theme_override_font_sizes/font_size = 13
+custom_colors/font_color = Color(0.8, 0.8, 0.9, 1)
+
+[node name="HireButton" type="Button"]
+name = "HireButton"
+text = "Einstellen"
+custom_minimum_size = Vector2(90, 30)
+flat = false
+
+[node name="FireButton" type="Button"]
+name = "FireButton"
+text = "Entlassen"
+custom_minimum_size = Vector2(90, 30)
+flat = false

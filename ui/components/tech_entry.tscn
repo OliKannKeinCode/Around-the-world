@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/tech_entry.gd" id="1"]
+
+[node name="TechEntry" type="HBoxContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+theme_type_variation = "panel"
+custom_constants/separation = 10
+custom_minimum_size = Vector2(0, 50)
+
+[node name="InfoContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 2
+
+[node name="NameLabel" type="Label"]
+name = "NameLabel"
+text = "Technologie"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="DescriptionLabel" type="Label"]
+name = "DescriptionLabel"
+text = "Beschreibung"
+theme_override_font_sizes/font_size_small = 11
+custom_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+autowrap_mode = 1
+
+[node name="CostLabel" type="Label"]
+name = "CostLabel"
+text = "Kosten: 0 Wissen"
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.6, 0.9, 1, 1)
+
+[node name="ResearchButton" type="Button"]
+name = "ResearchButton"
+text = "Forschen"
+custom_minimum_size = Vector2(100, 35)
+flat = false
+
+[node name="ExcludesLabel" type="Label"]
+name = "ExcludesLabel"
+text = ""
+theme_override_font_sizes/font_size_small = 10
+custom_colors/font_color = Color(1, 0.6, 0.6, 1)
+visible = false

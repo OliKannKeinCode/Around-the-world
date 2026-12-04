@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/planet_entry.gd" id="1"]
+
+[node name="PlanetEntry" type="HBoxContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+theme_type_variation = "panel"
+custom_constants/separation = 10
+custom_minimum_size = Vector2(0, 60)
+
+[node name="InfoContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 2
+
+[node name="NameLabel" type="Label"]
+name = "NameLabel"
+text = "Planet"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="DetailsLabel" type="Label"]
+name = "DetailsLabel"
+text = "Umfang: 0 km | Gravitation: 1.0g"
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+
+[node name="StatusLabel" type="Label"]
+name = "StatusLabel"
+text = "Verfügbar"
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.6, 1, 0.6, 1)
+
+[node name="TravelButton" type="Button"]
+name = "TravelButton"
+text = "Reisen"
+custom_minimum_size = Vector2(100, 35)
+flat = false

@@ -1,0 +1,46 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/tabs/map_tab.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/components/route_entry.tscn" id="2"]
+
+[node name="MapTab" type="ScrollContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+
+[node name="MapContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 15
+
+[node name="CurrentRouteInfo" type="VBoxContainer"]
+custom_constants/separation = 5
+
+[node name="RouteLabel" type="Label"]
+name = "RouteLabel"
+text = "Aktuelle Route: Nördliche Route"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="RouteProgressLabel" type="Label"]
+name = "RouteProgressLabel"
+text = "Routenfortschritt: 0.00%"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.7, 1, 0.7, 1)
+
+[node name="RegionProgressBar" type="ProgressBar"]
+name = "RegionProgressBar"
+
+[node name="CurrentRegionInfo" type="Label"]
+name = "CurrentRegionInfo"
+text = "Region: Europäische Ebenen | 0 / 2.000.000 m"
+theme_override_font_sizes/font_size = 13
+custom_colors/font_color = Color(0.8, 0.8, 0.8, 1)
+
+[node name="RouteSelection" type="VBoxContainer"]
+custom_constants/separation = 10
+
+[node name="RouteSelectLabel" type="Label"]
+text = "Route wählen (nur am Anfang möglich):"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.8, 0.8, 1, 1)
+
+[node name="RoutesList" type="VBoxContainer"]
+name = "RoutesList"
+custom_constants/separation = 5

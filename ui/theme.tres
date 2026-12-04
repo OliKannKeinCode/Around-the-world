@@ -1,0 +1,199 @@
+[gd_resource type="Theme" load_steps=1 format=3]
+
+[resource]
+default_font = SubResource("Font_1")
+font_sizes = {
+"font_size": 16,
+"font_size_title": 24,
+"font_size_small": 12
+}
+colors = {
+"font_color": Color(0.9, 0.9, 0.9, 1),
+"font_color_disabled": Color(0.5, 0.5, 0.5, 1),
+"font_color_hover": Color(1, 1, 0.8, 1),
+"font_color_pressed": Color(0.8, 1, 0.8, 1),
+"window_bg": Color(0.15, 0.15, 0.18, 1),
+"panel_bg": Color(0.18, 0.18, 0.22, 1),
+"button_bg": Color(0.25, 0.25, 0.3, 1),
+"button_hover": Color(0.3, 0.3, 0.38, 1),
+"button_pressed": Color(0.2, 0.35, 0.2, 1),
+"button_disabled": Color(0.2, 0.2, 0.25, 1),
+"accent_color": Color(0.3, 0.6, 0.9, 1),
+"accent_hover": Color(0.4, 0.7, 1, 1),
+"warning_color": Color(0.9, 0.6, 0.2, 1),
+"error_color": Color(0.9, 0.3, 0.3, 1),
+"success_color": Color(0.3, 0.8, 0.4, 1),
+"resource_positive": Color(0.4, 1, 0.4, 1),
+"resource_negative": Color(1, 0.4, 0.4, 1),
+"resource_neutral": Color(1, 1, 0.6, 1),
+"progress_bg": Color(0.1, 0.1, 0.15, 1),
+"progress_fill": Color(0.3, 0.7, 0.3, 1),
+"border_color": Color(0.3, 0.3, 0.4, 1),
+"focus_color": Color(0.3, 0.6, 0.9, 0.5),
+"tooltip_bg": Color(0.1, 0.1, 0.15, 0.95),
+"tooltip_border": Color(0.4, 0.4, 0.5, 1)
+}
+constants = {
+"corner_radius": 6,
+"border_width": 1,
+"button_border_width": 1,
+"panel_margin": 8,
+"item_margin": 4,
+"separator_thickness": 1,
+"tab_height": 32,
+"slider_grabber_size": 16,
+"scrollbar_thickness": 10
+}
+styles = {
+"panel": StyleBoxFlat {
+bg_color = Color(0.18, 0.18, 0.22, 1)
+border_color = Color(0.3, 0.3, 0.4, 1)
+border_width = 1
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+content_margin_top = 8
+content_margin_bottom = 8
+content_margin_left = 8
+content_margin_right = 8
+},
+"button": StyleBoxFlat {
+bg_color = Color(0.25, 0.25, 0.3, 1)
+border_color = Color(0.4, 0.4, 0.5, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+content_margin_top = 6
+content_margin_bottom = 6
+content_margin_left = 12
+content_margin_right = 12
+},
+"button_hover": StyleBoxFlat {
+bg_color = Color(0.3, 0.3, 0.38, 1)
+border_color = Color(0.5, 0.5, 0.6, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+content_margin_top = 6
+content_margin_bottom = 6
+content_margin_left = 12
+content_margin_right = 12
+},
+"button_pressed": StyleBoxFlat {
+bg_color = Color(0.2, 0.35, 0.2, 1)
+border_color = Color(0.3, 0.6, 0.3, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+content_margin_top = 6
+content_margin_bottom = 6
+content_margin_left = 12
+content_margin_right = 12
+},
+"button_disabled": StyleBoxFlat {
+bg_color = Color(0.2, 0.2, 0.25, 1)
+border_color = Color(0.3, 0.3, 0.35, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+content_margin_top = 6
+content_margin_bottom = 6
+content_margin_left = 12
+content_margin_right = 12
+},
+"tabbar": StyleBoxFlat {
+bg_color = Color(0.15, 0.15, 0.18, 1)
+border_color = Color(0.3, 0.3, 0.4, 1)
+border_width = 1
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+content_margin_top = 4
+content_margin_bottom = 4
+content_margin_left = 8
+content_margin_right = 8
+},
+"tab_selected": StyleBoxFlat {
+bg_color = Color(0.25, 0.25, 0.3, 1)
+border_color = Color(0.3, 0.6, 0.9, 1)
+border_width = 2
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+content_margin_top = 6
+content_margin_bottom = 6
+content_margin_left = 16
+content_margin_right = 16
+},
+"tab_unselected": StyleBoxFlat {
+bg_color = Color(0.18, 0.18, 0.22, 1)
+border_color = Color(0.3, 0.3, 0.4, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+content_margin_top = 6
+content_margin_bottom = 6
+content_margin_left = 16
+content_margin_right = 16
+},
+"line_edit": StyleBoxFlat {
+bg_color = Color(0.12, 0.12, 0.15, 1)
+border_color = Color(0.3, 0.3, 0.4, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+content_margin_top = 4
+content_margin_bottom = 4
+content_margin_left = 8
+content_margin_right = 8
+},
+"slider": StyleBoxFlat {
+bg_color = Color(0.2, 0.2, 0.25, 1)
+border_color = Color(0.3, 0.3, 0.4, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+content_margin_top = 4
+content_margin_bottom = 4
+},
+"progress_bar": StyleBoxFlat {
+bg_color = Color(0.1, 0.1, 0.15, 1)
+border_color = Color(0.3, 0.3, 0.4, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+},
+"tooltip": StyleBoxFlat {
+bg_color = Color(0.1, 0.1, 0.15, 0.95)
+border_color = Color(0.4, 0.4, 0.5, 1)
+border_width = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+content_margin_top = 6
+content_margin_bottom = 6
+content_margin_left = 10
+content_margin_right = 10
+}
+}
+
+[sub_resource type="FontFile" id="Font_1"]
+path = "res://fonts/DejaVuSans.ttf"
+size = 16
+antialiased = true
+force_autohinter = false
+hinting = 1

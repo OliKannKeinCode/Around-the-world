@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/route_entry.gd" id="1"]
+
+[node name="RouteEntry" type="HBoxContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+theme_type_variation = "panel"
+custom_constants/separation = 10
+custom_minimum_size = Vector2(0, 60)
+
+[node name="InfoContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 2
+
+[node name="NameLabel" type="Label"]
+name = "NameLabel"
+text = "Route"
+theme_override_font_sizes/font_size = 14
+custom_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+
+[node name="DescriptionLabel" type="Label"]
+name = "DescriptionLabel"
+text = "Beschreibung"
+theme_override_font_sizes/font_size_small = 11
+custom_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+
+[node name="DetailsLabel" type="Label"]
+name = "DetailsLabel"
+text = "Länge: 0 km | Regionen: 0"
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.8, 0.8, 0.9, 1)
+
+[node name="SelectButton" type="Button"]
+name = "SelectButton"
+text = "Wählen"
+custom_minimum_size = Vector2(100, 35)
+flat = false

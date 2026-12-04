@@ -1,0 +1,65 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/tabs/stats_tab.gd" id="1"]
+
+[node name="StatsTab" type="ScrollContainer" layout_mode=3 anchors_preset=15]
+script = ExtResource("1")
+
+[node name="StatsContainer" type="VBoxContainer" layout_mode=3 anchors_preset=15]
+custom_constants/separation = 15
+
+[node name="SessionStats" type="VBoxContainer"]
+custom_constants/separation = 5
+
+[node name="SessionLabel" type="Label"]
+text = "Sitzungsstatistiken"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.8, 1, 0.8, 1)
+
+[node name="SessionPlaytime" type="Label"]
+name = "SessionPlaytime"
+text = "Spielzeit: 0:00:00"
+theme_override_font_sizes/font_size = 13
+
+[node name="SessionWallBuilt" type="Label"]
+name = "SessionWallBuilt"
+text = "Mauer gebaut: 0 m"
+theme_override_font_sizes/font_size = 13
+
+[node name="SessionClicks" type="Label"]
+name = "SessionClicks"
+text = "Klicks: 0"
+theme_override_font_sizes/font_size = 13
+
+[node name="LifetimeStats" type="VBoxContainer"]
+custom_constants/separation = 5
+
+[node name="LifetimeLabel" type="Label"]
+text = "Gesamtstatistiken (alle Dynastien)"
+theme_override_font_sizes/font_size = 16
+custom_colors/font_color = Color(0.8, 0.8, 1, 1)
+
+[node name="LifetimePlaytime" type="Label"]
+name = "LifetimePlaytime"
+text = "Gesamtspielzeit: 0:00:00"
+theme_override_font_sizes/font_size = 13
+
+[node name="LifetimeWallBuilt" type="Label"]
+name = "LifetimeWallBuilt"
+text = "Gesamtmauer: 0 m"
+theme_override_font_sizes/font_size = 13
+
+[node name="LifetimeDynasties" type="Label"]
+name = "LifetimeDynasties"
+text = "Dynastien: 0"
+theme_override_font_sizes/font_size = 13
+
+[node name="LifetimePrestige" type="Label"]
+name = "LifetimePrestige"
+text = "Gesamtruhm: 0"
+theme_override_font_sizes/font_size = 13
+
+[node name="LifetimeAchievements" type="Label"]
+name = "LifetimeAchievements"
+text = "Erfolge: 0"
+theme_override_font_sizes/font_size = 13

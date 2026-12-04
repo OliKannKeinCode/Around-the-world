@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://core/game_state.gd" id="1"]
+[ext_resource type="Script" path="res://core/save_system.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/main.tscn" id="3"]
+
+[node name="Boot" type="Node"]
+script = ExtResource("1")
+
+[node name="SaveSystem" type="Node" instance=ExtResource("2")]
+autoload = true
+
+[node name="MainScene" type="PackedScene" instance=ExtResource("3")]

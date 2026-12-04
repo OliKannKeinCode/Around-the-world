@@ -1,0 +1,51 @@
+[gd_scene load_steps=2 format=3 uid://bh2kq9x7m1n3p]
+
+[ext_resource type="Script" path="res://ui/components/status_bar.gd" id="1"]
+
+[node name="StatusBar" type="HBoxContainer" layout_mode=3 anchors_preset=12]
+script = ExtResource("1")
+custom_constants/separation = 20
+custom_minimum_size = Vector2(0, 25)
+
+[node name="ProgressLabel" type="Label"]
+name = "ProgressLabel"
+text = "Fortschritt: 0.00%"
+horizontal_alignment = 0
+theme_override_font_sizes/font_size = 13
+custom_colors/font_color = Color(0.8, 0.8, 0.8, 1)
+
+[node name="SpeedLabel" type="Label"]
+name = "SpeedLabel"
+text = "Geschwindigkeit: 1.0x"
+horizontal_alignment = 0
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.7, 0.7, 0.9, 1)
+
+[node name="PauseLabel" type="Label"]
+name = "PauseLabel"
+text = ""
+horizontal_alignment = 0
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(1, 0.8, 0.3, 1)
+
+[node name="MessageLabel" type="Label"]
+name = "MessageLabel"
+text = ""
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.6, 1, 0.6, 1)
+visible = false
+
+[node name="DynastyLabel" type="Label"]
+name = "DynastyLabel"
+text = "Dynastie: 1"
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.9, 0.7, 1, 1)
+
+[node name="PlanetLabel" type="Label"]
+name = "PlanetLabel"
+text = "Planet: Erde"
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 12
+custom_colors/font_color = Color(0.7, 0.9, 1, 1)
